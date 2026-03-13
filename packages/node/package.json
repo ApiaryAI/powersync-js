@@ -70,7 +70,7 @@
     "async-mutex": "catalog:",
     "bson": "catalog:",
     "comlink": "catalog:",
-    "undici": "^7.11.0"
+    "undici": "^7.24.0"
   },
   "devDependencies": {
     "@powersync/drizzle-driver": "workspace:*",
