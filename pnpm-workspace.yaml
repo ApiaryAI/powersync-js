@@ -35,7 +35,7 @@ catalog:
   # Database libraries
   bson: ^6.10.4
   drizzle-orm: ^0.44.7
-  kysely: ^0.28.0
+  kysely: ^0.28.11
 
   # Build tools
   rollup: ^4.52.5
