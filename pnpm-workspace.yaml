@@ -57,7 +57,7 @@ catalog:
   glob: ^11.0.0
   js-logger: ^1.6.1
   p-defer: ^4.0.1
-  uuid: ^11.1.0
+  uuid: ^14.0.0
 
 onlyBuiltDependencies:
   - better-sqlite3
