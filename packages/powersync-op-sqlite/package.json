@@ -86,7 +86,7 @@
     "react": "^19.2.0",
     "react-native": "catalog:",
     "react-native-builder-bob": "^0.40.17",
-    "turbo": "^2.7.3"
+    "turbo": "^2.9.14"
   },
   "eslintIgnore": [
     "node_modules/",
